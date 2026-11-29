@@ -101,7 +101,7 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, fold
 ---
 
 <!-- PROXYFORGE:START -->
-**486** proxy aktif | HTTP: **246** | SOCKS4: **203** | SOCKS5: **37**
+**622** proxy aktif | HTTP: **317** | SOCKS4: **243** | SOCKS5: **62**
 
 | Kategori | Link Raw |
 |---|---|
@@ -113,7 +113,7 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, fold
 | JSON | `results/all.json` |
 | CSV | `results/all.csv` |
 
-Top negara: ID (49), US (45), RU (32), CN (30), BR (24), IN (19), CO (19), PK (18), VN (17), TH (14)
+Top negara: ID (68), CN (57), US (49), IN (27), RU (27), BR (26), VN (23), TH (20), CO (18), PH (17)
 
 _Diupdate otomatis oleh GitHub Actions setiap 2 jam._
 <!-- PROXYFORGE:END -->
